@@ -1,0 +1,24 @@
+# Training data and generated YOLO datasets
+dataset/images/
+dataset/labels/
+dataset/voc_labels/
+dataset/meta-data/
+dataset/yolo/images/
+dataset/yolo/labels/
+*.cache
+
+# Model weights and generated training output
+models/*.pt
+*.pt
+runs/
+
+# Python and Streamlit runtime files
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.venv/
+venv/
+
+# Generated media
+*.mp4
+*.avi
